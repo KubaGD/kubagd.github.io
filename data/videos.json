@@ -1,12 +1,21 @@
 {
  "videos": [
   {
+   "id": "v9jYOCEAy24",
+   "title": "2026年にゃんこ大戦争バロンドール【にゃんこ大戦争】",
+   "published": "2026-11-30T06:00:14+00:00",
+   "short": false,
+   "kind": "video",
+   "views": 6740,
+   "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
+  },
+  {
    "id": "AiiO00xnBwE",
    "title": "エターニスやっぱりもどかしい",
    "published": "2026-11-29T00:50:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 14854,
+   "views": 17026,
    "excerpt": ""
   },
   {
@@ -15,7 +24,7 @@
    "published": "2026-11-29T00:41:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 4358,
+   "views": 4832,
    "excerpt": ""
   },
   {
@@ -24,7 +33,7 @@
    "published": "2026-11-28T23:47:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 5333,
+   "views": 5895,
    "excerpt": ""
   },
   {
@@ -33,7 +42,7 @@
    "published": "2026-11-28T23:21:01+00:00",
    "short": true,
    "kind": "short",
-   "views": 50748,
+   "views": 53964,
    "excerpt": ""
   },
   {
@@ -42,7 +51,7 @@
    "published": "2026-11-28T23:00:10+00:00",
    "short": true,
    "kind": "short",
-   "views": 13941,
+   "views": 15085,
    "excerpt": ""
   },
   {
@@ -51,7 +60,7 @@
    "published": "2026-11-28T05:07:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 12529,
+   "views": 12893,
    "excerpt": ""
   },
   {
@@ -60,7 +69,7 @@
    "published": "2026-11-28T04:42:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 14675,
+   "views": 15059,
    "excerpt": ""
   },
   {
@@ -69,7 +78,7 @@
    "published": "2026-11-27T22:28:08+00:00",
    "short": true,
    "kind": "short",
-   "views": 52013,
+   "views": 56275,
    "excerpt": ""
   },
   {
@@ -87,7 +96,7 @@
    "published": "2026-11-27T10:19:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 24553,
+   "views": 25013,
    "excerpt": ""
   },
   {
@@ -96,7 +105,7 @@
    "published": "2026-11-27T09:33:25+00:00",
    "short": true,
    "kind": "short",
-   "views": 109059,
+   "views": 112904,
    "excerpt": ""
   },
   {
@@ -105,7 +114,7 @@
    "published": "2026-11-26T07:23:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 35555,
+   "views": 35708,
    "excerpt": ""
   },
   {
@@ -114,7 +123,7 @@
    "published": "2026-11-26T06:56:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 25981,
+   "views": 26199,
    "excerpt": ""
   },
   {
@@ -123,7 +132,7 @@
    "published": "2026-11-26T06:43:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 28459,
+   "views": 28587,
    "excerpt": ""
   },
   {
@@ -132,7 +141,7 @@
    "published": "2026-11-26T04:54:57+00:00",
    "short": true,
    "kind": "short",
-   "views": 23212,
+   "views": 23294,
    "excerpt": ""
   },
   {
@@ -150,7 +159,7 @@
    "published": "2026-11-25T10:47:59+00:00",
    "short": true,
    "kind": "short",
-   "views": 15179,
+   "views": 15249,
    "excerpt": ""
   },
   {
@@ -710,15 +719,6 @@
    "kind": "short",
    "views": 37646,
    "excerpt": ""
-  },
-  {
-   "id": "qhq6UXsYTX0",
-   "title": "ちび達の本能",
-   "published": "2026-11-03T10:03:49+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 16748,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -746,7 +746,7 @@
    "published": "2026-10-16T04:16:19+00:00",
    "short": false,
    "kind": "live",
-   "views": 1393,
+   "views": 1394,
    "excerpt": ""
   },
   {
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1797,
+   "views": 1798,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2945,
+   "views": 2946,
    "excerpt": ""
   },
   {
@@ -845,7 +845,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6201,
+   "views": 6202,
    "excerpt": ""
   },
   {
