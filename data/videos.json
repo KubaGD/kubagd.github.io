@@ -1,12 +1,21 @@
 {
  "videos": [
   {
+   "id": "8sFY5kcYRDc",
+   "title": "メタルに困っているなら対メタルの育成を優先すべき",
+   "published": "2026-11-30T12:24:14+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 16024,
+   "excerpt": ""
+  },
+  {
    "id": "v9jYOCEAy24",
    "title": "2026年にゃんこ大戦争バロンドール【にゃんこ大戦争】",
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 6740,
+   "views": 19282,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -15,7 +24,7 @@
    "published": "2026-11-29T00:50:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 17026,
+   "views": 19554,
    "excerpt": ""
   },
   {
@@ -24,7 +33,7 @@
    "published": "2026-11-29T00:41:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 4832,
+   "views": 5384,
    "excerpt": ""
   },
   {
@@ -33,7 +42,7 @@
    "published": "2026-11-28T23:47:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 5895,
+   "views": 6613,
    "excerpt": ""
   },
   {
@@ -42,7 +51,7 @@
    "published": "2026-11-28T23:21:01+00:00",
    "short": true,
    "kind": "short",
-   "views": 53964,
+   "views": 57463,
    "excerpt": ""
   },
   {
@@ -51,7 +60,7 @@
    "published": "2026-11-28T23:00:10+00:00",
    "short": true,
    "kind": "short",
-   "views": 15085,
+   "views": 16264,
    "excerpt": ""
   },
   {
@@ -60,7 +69,7 @@
    "published": "2026-11-28T05:07:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 12893,
+   "views": 13212,
    "excerpt": ""
   },
   {
@@ -69,7 +78,7 @@
    "published": "2026-11-28T04:42:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 15059,
+   "views": 15411,
    "excerpt": ""
   },
   {
@@ -78,7 +87,7 @@
    "published": "2026-11-27T22:28:08+00:00",
    "short": true,
    "kind": "short",
-   "views": 56275,
+   "views": 58290,
    "excerpt": ""
   },
   {
@@ -96,7 +105,7 @@
    "published": "2026-11-27T10:19:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 25013,
+   "views": 25385,
    "excerpt": ""
   },
   {
@@ -105,7 +114,7 @@
    "published": "2026-11-27T09:33:25+00:00",
    "short": true,
    "kind": "short",
-   "views": 112904,
+   "views": 118480,
    "excerpt": ""
   },
   {
@@ -114,7 +123,7 @@
    "published": "2026-11-26T07:23:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 35708,
+   "views": 36021,
    "excerpt": ""
   },
   {
@@ -123,7 +132,7 @@
    "published": "2026-11-26T06:56:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 26199,
+   "views": 26475,
    "excerpt": ""
   },
   {
@@ -132,7 +141,7 @@
    "published": "2026-11-26T06:43:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 28587,
+   "views": 28833,
    "excerpt": ""
   },
   {
@@ -141,7 +150,7 @@
    "published": "2026-11-26T04:54:57+00:00",
    "short": true,
    "kind": "short",
-   "views": 23294,
+   "views": 23566,
    "excerpt": ""
   },
   {
@@ -710,15 +719,6 @@
    "kind": "short",
    "views": 13123,
    "excerpt": ""
-  },
-  {
-   "id": "Z_4RuYK459w",
-   "title": "超極について",
-   "published": "2026-11-03T22:00:16+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 37646,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1798,
+   "views": 1799,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2946,
+   "views": 2947,
    "excerpt": ""
   },
   {
@@ -917,7 +917,7 @@
    "published": "2026-02-10T10:00:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 728,
+   "views": 729,
    "excerpt": ""
   },
   {
