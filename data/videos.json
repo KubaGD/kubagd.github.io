@@ -1,6 +1,51 @@
 {
  "videos": [
   {
+   "id": "qy3VKxogHZg",
+   "title": "カンナは良キャラ",
+   "published": "2026-12-03T10:15:06+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 3245,
+   "excerpt": ""
+  },
+  {
+   "id": "l_XebHt7ceY",
+   "title": "【VS ニャンダム】織田とエターニスを見比べてみる",
+   "published": "2026-12-03T10:09:30+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 17199,
+   "excerpt": ""
+  },
+  {
+   "id": "v7mMMz-bBs8",
+   "title": "にゃんまのLv.60は第四形態確定か？",
+   "published": "2026-12-03T08:41:26+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 13382,
+   "excerpt": ""
+  },
+  {
+   "id": "5iRWdZ516KQ",
+   "title": "イザナミは唯一無二のキャラ、その理由は…",
+   "published": "2026-12-03T08:07:56+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 19054,
+   "excerpt": ""
+  },
+  {
+   "id": "gANBgSPuaZg",
+   "title": "イザナギはアマテラスの上位互換なのか？",
+   "published": "2026-12-03T07:29:31+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 14896,
+   "excerpt": ""
+  },
+  {
    "id": "KKPhDhhpcJo",
    "title": "14周年【にゃんこ大戦争】",
    "published": "2026-12-02T13:33:15+00:00",
@@ -15,7 +60,7 @@
    "published": "2026-12-01T07:49:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 38593,
+   "views": 43632,
    "excerpt": ""
   },
   {
@@ -24,7 +69,7 @@
    "published": "2026-12-01T06:39:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 14664,
+   "views": 18243,
    "excerpt": ""
   },
   {
@@ -33,7 +78,7 @@
    "published": "2026-12-01T06:33:47+00:00",
    "short": true,
    "kind": "short",
-   "views": 13722,
+   "views": 16141,
    "excerpt": ""
   },
   {
@@ -42,7 +87,7 @@
    "published": "2026-12-01T06:16:09+00:00",
    "short": true,
    "kind": "short",
-   "views": 18519,
+   "views": 22253,
    "excerpt": ""
   },
   {
@@ -51,7 +96,7 @@
    "published": "2026-12-01T05:48:37+00:00",
    "short": true,
    "kind": "short",
-   "views": 38728,
+   "views": 43871,
    "excerpt": ""
   },
   {
@@ -60,7 +105,7 @@
    "published": "2026-12-01T04:55:17+00:00",
    "short": true,
    "kind": "short",
-   "views": 23652,
+   "views": 28426,
    "excerpt": ""
   },
   {
@@ -69,7 +114,7 @@
    "published": "2026-11-30T12:24:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 20566,
+   "views": 21451,
    "excerpt": ""
   },
   {
@@ -78,7 +123,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 27600,
+   "views": 29691,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -87,7 +132,7 @@
    "published": "2026-11-29T00:50:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 22389,
+   "views": 23349,
    "excerpt": ""
   },
   {
@@ -96,7 +141,7 @@
    "published": "2026-11-29T00:41:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 6430,
+   "views": 6814,
    "excerpt": ""
   },
   {
@@ -105,7 +150,7 @@
    "published": "2026-11-28T23:47:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 7676,
+   "views": 7943,
    "excerpt": ""
   },
   {
@@ -674,51 +719,6 @@
    "kind": "short",
    "views": 8678,
    "excerpt": ""
-  },
-  {
-   "id": "Bg1_UqgFLxk",
-   "title": "汎用編成の七穂について",
-   "published": "2026-11-08T10:30:12+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 12900,
-   "excerpt": ""
-  },
-  {
-   "id": "tkWF545DiRU",
-   "title": "ハデス、サキ、クレイG、どれを開けるか？",
-   "published": "2026-11-07T22:30:28+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 11627,
-   "excerpt": ""
-  },
-  {
-   "id": "WLW8cGSIOrE",
-   "title": "Lv.60どれを開けるか？",
-   "published": "2026-11-06T22:30:15+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 16221,
-   "excerpt": ""
-  },
-  {
-   "id": "4j--SDboMwQ",
-   "title": "エマのLv.60について",
-   "published": "2026-11-06T22:30:05+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 14752,
-   "excerpt": ""
-  },
-  {
-   "id": "E8qo7MHG9DU",
-   "title": "にゃんこ大戦争 2026年バロンドール【にゃんこ大戦争】",
-   "published": "2026-11-06T11:56:47+00:00",
-   "short": false,
-   "kind": "live",
-   "views": 0,
-   "excerpt": "・道義（道徳、モラル、配慮、いわゆる人としての部分）"
   }
  ],
  "sub": [
@@ -746,7 +746,7 @@
    "published": "2026-10-16T04:16:19+00:00",
    "short": false,
    "kind": "live",
-   "views": 1394,
+   "views": 1396,
    "excerpt": ""
   },
   {
@@ -755,7 +755,7 @@
    "published": "2026-10-12T04:17:15+00:00",
    "short": false,
    "kind": "live",
-   "views": 168,
+   "views": 170,
    "excerpt": "ポケモン金で止まっています！ほぼほぼ何も知りません！初見楽しみます！！"
   },
   {
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1804,
+   "views": 1807,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2948,
+   "views": 2951,
    "excerpt": ""
   },
   {
@@ -845,7 +845,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6205,
+   "views": 6206,
    "excerpt": ""
   },
   {
