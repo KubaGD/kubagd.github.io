@@ -1,12 +1,30 @@
 {
  "videos": [
   {
+   "id": "is-qt9vjQ_w",
+   "title": "レジェランで遊ぶ",
+   "published": "2026-12-04T02:00:08+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 5065,
+   "excerpt": ""
+  },
+  {
+   "id": "rl12O-8q12g",
+   "title": "ウィンディとサンディア、どっちを育てるか？",
+   "published": "2026-12-03T22:00:21+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 12177,
+   "excerpt": ""
+  },
+  {
    "id": "qy3VKxogHZg",
    "title": "カンナは良キャラ",
    "published": "2026-12-03T10:15:06+00:00",
    "short": true,
    "kind": "short",
-   "views": 3245,
+   "views": 6180,
    "excerpt": ""
   },
   {
@@ -15,7 +33,7 @@
    "published": "2026-12-03T10:09:30+00:00",
    "short": true,
    "kind": "short",
-   "views": 17199,
+   "views": 31362,
    "excerpt": ""
   },
   {
@@ -24,7 +42,7 @@
    "published": "2026-12-03T08:41:26+00:00",
    "short": true,
    "kind": "short",
-   "views": 13382,
+   "views": 26321,
    "excerpt": ""
   },
   {
@@ -33,7 +51,7 @@
    "published": "2026-12-03T08:07:56+00:00",
    "short": true,
    "kind": "short",
-   "views": 19054,
+   "views": 37239,
    "excerpt": ""
   },
   {
@@ -42,7 +60,7 @@
    "published": "2026-12-03T07:29:31+00:00",
    "short": true,
    "kind": "short",
-   "views": 14896,
+   "views": 19781,
    "excerpt": ""
   },
   {
@@ -60,7 +78,7 @@
    "published": "2026-12-01T07:49:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 43632,
+   "views": 44369,
    "excerpt": ""
   },
   {
@@ -69,7 +87,7 @@
    "published": "2026-12-01T06:39:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 18243,
+   "views": 19411,
    "excerpt": ""
   },
   {
@@ -78,7 +96,7 @@
    "published": "2026-12-01T06:33:47+00:00",
    "short": true,
    "kind": "short",
-   "views": 16141,
+   "views": 16571,
    "excerpt": ""
   },
   {
@@ -87,7 +105,7 @@
    "published": "2026-12-01T06:16:09+00:00",
    "short": true,
    "kind": "short",
-   "views": 22253,
+   "views": 23382,
    "excerpt": ""
   },
   {
@@ -96,7 +114,7 @@
    "published": "2026-12-01T05:48:37+00:00",
    "short": true,
    "kind": "short",
-   "views": 43871,
+   "views": 45405,
    "excerpt": ""
   },
   {
@@ -105,7 +123,7 @@
    "published": "2026-12-01T04:55:17+00:00",
    "short": true,
    "kind": "short",
-   "views": 28426,
+   "views": 29353,
    "excerpt": ""
   },
   {
@@ -114,7 +132,7 @@
    "published": "2026-11-30T12:24:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 21451,
+   "views": 21797,
    "excerpt": ""
   },
   {
@@ -123,7 +141,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 29691,
+   "views": 30405,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -132,7 +150,7 @@
    "published": "2026-11-29T00:50:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 23349,
+   "views": 23548,
    "excerpt": ""
   },
   {
@@ -701,24 +719,6 @@
    "kind": "short",
    "views": 51229,
    "excerpt": ""
-  },
-  {
-   "id": "Zq7OeorgzQo",
-   "title": "七穂とヴェルヴェーヌを見てみる",
-   "published": "2026-11-10T03:06:09+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 48669,
-   "excerpt": ""
-  },
-  {
-   "id": "9-QqYPlxVWE",
-   "title": "にゃんこ道検定12-3について",
-   "published": "2026-11-08T22:30:05+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 8678,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1807,
+   "views": 1809,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2951,
+   "views": 2953,
    "excerpt": ""
   },
   {
@@ -845,7 +845,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6206,
+   "views": 6207,
    "excerpt": ""
   },
   {
@@ -854,7 +854,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3270,
+   "views": 3272,
    "excerpt": ""
   },
   {
@@ -872,7 +872,7 @@
    "published": "2026-07-09T23:00:12+00:00",
    "short": true,
    "kind": "short",
-   "views": 1626,
+   "views": 1627,
    "excerpt": ""
   },
   {
@@ -881,7 +881,7 @@
    "published": "2026-07-09T23:00:00+00:00",
    "short": true,
    "kind": "short",
-   "views": 2779,
+   "views": 2781,
    "excerpt": ""
   },
   {
@@ -917,7 +917,7 @@
    "published": "2026-02-10T10:00:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 729,
+   "views": 731,
    "excerpt": ""
   },
   {
@@ -926,7 +926,7 @@
    "published": "2026-02-09T15:47:47+00:00",
    "short": true,
    "kind": "short",
-   "views": 1863,
+   "views": 1865,
    "excerpt": ""
   },
   {
@@ -935,7 +935,7 @@
    "published": "2025-08-29T17:40:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 622,
+   "views": 624,
    "excerpt": ""
   },
   {
@@ -944,7 +944,7 @@
    "published": "2025-08-29T14:54:35+00:00",
    "short": true,
    "kind": "short",
-   "views": 2027,
+   "views": 2028,
    "excerpt": ""
   },
   {
@@ -953,7 +953,7 @@
    "published": "2024-12-04T20:25:00+00:00",
    "short": true,
    "kind": "short",
-   "views": 866,
+   "views": 869,
    "excerpt": ""
   },
   {
@@ -962,7 +962,7 @@
    "published": "2024-11-13T10:01:03+00:00",
    "short": true,
    "kind": "short",
-   "views": 3602,
+   "views": 3605,
    "excerpt": ""
   },
   {
@@ -971,7 +971,7 @@
    "published": "2024-11-11T10:30:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 7250,
+   "views": 7252,
    "excerpt": ""
   },
   {
@@ -980,7 +980,7 @@
    "published": "2024-10-16T09:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 374,
+   "views": 376,
    "excerpt": ""
   },
   {
@@ -989,7 +989,7 @@
    "published": "2024-10-15T10:00:25+00:00",
    "short": true,
    "kind": "short",
-   "views": 127,
+   "views": 129,
    "excerpt": ""
   }
  ]
