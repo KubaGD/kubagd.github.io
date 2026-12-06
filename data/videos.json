@@ -1,12 +1,48 @@
 {
  "videos": [
   {
+   "id": "BfjyyK0lTrc",
+   "title": "ガネーシャの本能玉は？",
+   "published": "2026-12-06T08:25:45+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 2098,
+   "excerpt": ""
+  },
+  {
+   "id": "73_c5vs9BV0",
+   "title": "武田の本能玉は？",
+   "published": "2026-12-06T06:54:45+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 5065,
+   "excerpt": ""
+  },
+  {
+   "id": "AHU3fe1iUWc",
+   "title": "ガメレオンの本能玉は？",
+   "published": "2026-12-06T06:23:42+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 4144,
+   "excerpt": ""
+  },
+  {
+   "id": "6bNpQjvHbGE",
+   "title": "NPとプラス値、どんな基準で分けているか？",
+   "published": "2026-12-06T05:37:48+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 8717,
+   "excerpt": ""
+  },
+  {
    "id": "3o4qgcj4Gho",
    "title": "カイ、前田、アマテラス、誰を育てるか？",
    "published": "2026-12-05T02:00:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 24005,
+   "views": 26910,
    "excerpt": ""
   },
   {
@@ -15,7 +51,7 @@
    "published": "2026-12-04T23:00:13+00:00",
    "short": true,
    "kind": "short",
-   "views": 37223,
+   "views": 40073,
    "excerpt": ""
   },
   {
@@ -24,7 +60,7 @@
    "published": "2026-12-04T02:00:08+00:00",
    "short": true,
    "kind": "short",
-   "views": 34310,
+   "views": 36563,
    "excerpt": ""
   },
   {
@@ -33,7 +69,7 @@
    "published": "2026-12-03T22:00:21+00:00",
    "short": true,
    "kind": "short",
-   "views": 27748,
+   "views": 28636,
    "excerpt": ""
   },
   {
@@ -42,7 +78,7 @@
    "published": "2026-12-03T10:15:06+00:00",
    "short": true,
    "kind": "short",
-   "views": 11188,
+   "views": 12547,
    "excerpt": ""
   },
   {
@@ -51,7 +87,7 @@
    "published": "2026-12-03T10:09:30+00:00",
    "short": true,
    "kind": "short",
-   "views": 46858,
+   "views": 48340,
    "excerpt": ""
   },
   {
@@ -60,7 +96,7 @@
    "published": "2026-12-03T08:41:26+00:00",
    "short": true,
    "kind": "short",
-   "views": 33275,
+   "views": 34109,
    "excerpt": ""
   },
   {
@@ -69,7 +105,7 @@
    "published": "2026-12-03T08:07:56+00:00",
    "short": true,
    "kind": "short",
-   "views": 50581,
+   "views": 52141,
    "excerpt": ""
   },
   {
@@ -78,7 +114,7 @@
    "published": "2026-12-03T07:29:31+00:00",
    "short": true,
    "kind": "short",
-   "views": 22852,
+   "views": 23438,
    "excerpt": ""
   },
   {
@@ -96,7 +132,7 @@
    "published": "2026-12-01T07:49:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 47099,
+   "views": 47761,
    "excerpt": ""
   },
   {
@@ -105,7 +141,7 @@
    "published": "2026-12-01T06:39:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 23346,
+   "views": 24005,
    "excerpt": ""
   },
   {
@@ -159,7 +195,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 33141,
+   "views": 34182,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -683,42 +719,6 @@
    "kind": "short",
    "views": 56752,
    "excerpt": ""
-  },
-  {
-   "id": "T3QQBMvAKGw",
-   "title": "ミモーン、これで勝てますか？",
-   "published": "2026-11-13T07:12:17+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 23402,
-   "excerpt": ""
-  },
-  {
-   "id": "JDhORITg4Zw",
-   "title": "ナーラや限定無しでいけるのか？",
-   "published": "2026-11-12T02:26:44+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 22244,
-   "excerpt": ""
-  },
-  {
-   "id": "cvYRXrIddyQ",
-   "title": "アイスって強いよな",
-   "published": "2026-11-11T22:00:15+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 13070,
-   "excerpt": ""
-  },
-  {
-   "id": "-BmXVxMVPX8",
-   "title": "成田がヤバすぎる",
-   "published": "2026-11-11T08:00:12+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 37692,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -728,7 +728,7 @@
    "published": "2026-10-20T03:34:22+00:00",
    "short": false,
    "kind": "live",
-   "views": 1029,
+   "views": 1030,
    "excerpt": ""
   },
   {
@@ -755,7 +755,7 @@
    "published": "2026-10-12T04:17:15+00:00",
    "short": false,
    "kind": "live",
-   "views": 170,
+   "views": 171,
    "excerpt": "ポケモン金で止まっています！ほぼほぼ何も知りません！初見楽しみます！！"
   },
   {
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1812,
+   "views": 1816,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2956,
+   "views": 2957,
    "excerpt": ""
   },
   {
@@ -845,7 +845,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6207,
+   "views": 6209,
    "excerpt": ""
   },
   {
@@ -854,7 +854,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3273,
+   "views": 3274,
    "excerpt": ""
   },
   {
@@ -953,7 +953,7 @@
    "published": "2024-12-04T20:25:00+00:00",
    "short": true,
    "kind": "short",
-   "views": 870,
+   "views": 871,
    "excerpt": ""
   },
   {
