@@ -1,12 +1,39 @@
 {
  "videos": [
   {
+   "id": "oqw5jfhrCgs",
+   "title": "カイの本能玉は？",
+   "published": "2026-12-08T06:55:22+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 10221,
+   "excerpt": ""
+  },
+  {
+   "id": "o2F9TEqjzuE",
+   "title": "ハデスの本能玉は？",
+   "published": "2026-12-08T06:35:10+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 6774,
+   "excerpt": ""
+  },
+  {
+   "id": "rOyRJ68gbns",
+   "title": "このペンギンも相当ヤバいやつ",
+   "published": "2026-12-08T05:20:44+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 21143,
+   "excerpt": ""
+  },
+  {
    "id": "Hxyu6kp5Qro",
    "title": "アマテラスの本能玉は？",
    "published": "2026-12-08T00:05:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 1214,
+   "views": 5805,
    "excerpt": ""
   },
   {
@@ -15,7 +42,7 @@
    "published": "2026-12-07T23:00:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 2101,
+   "views": 10063,
    "excerpt": ""
   },
   {
@@ -24,7 +51,7 @@
    "published": "2026-12-06T08:25:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 9749,
+   "views": 10245,
    "excerpt": ""
   },
   {
@@ -33,7 +60,7 @@
    "published": "2026-12-06T06:54:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 14571,
+   "views": 15078,
    "excerpt": ""
   },
   {
@@ -42,7 +69,7 @@
    "published": "2026-12-06T06:23:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 10108,
+   "views": 10567,
    "excerpt": ""
   },
   {
@@ -51,7 +78,7 @@
    "published": "2026-12-06T05:37:48+00:00",
    "short": true,
    "kind": "short",
-   "views": 20917,
+   "views": 21554,
    "excerpt": ""
   },
   {
@@ -60,7 +87,7 @@
    "published": "2026-12-05T02:00:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 31606,
+   "views": 32250,
    "excerpt": ""
   },
   {
@@ -69,7 +96,7 @@
    "published": "2026-12-04T23:00:13+00:00",
    "short": true,
    "kind": "short",
-   "views": 44599,
+   "views": 45235,
    "excerpt": ""
   },
   {
@@ -78,7 +105,7 @@
    "published": "2026-12-04T02:00:08+00:00",
    "short": true,
    "kind": "short",
-   "views": 39139,
+   "views": 39501,
    "excerpt": ""
   },
   {
@@ -87,7 +114,7 @@
    "published": "2026-12-03T22:00:21+00:00",
    "short": true,
    "kind": "short",
-   "views": 30325,
+   "views": 30777,
    "excerpt": ""
   },
   {
@@ -96,7 +123,7 @@
    "published": "2026-12-03T10:15:06+00:00",
    "short": true,
    "kind": "short",
-   "views": 14808,
+   "views": 15193,
    "excerpt": ""
   },
   {
@@ -105,7 +132,7 @@
    "published": "2026-12-03T10:09:30+00:00",
    "short": true,
    "kind": "short",
-   "views": 52560,
+   "views": 53525,
    "excerpt": ""
   },
   {
@@ -213,7 +240,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 36357,
+   "views": 36792,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -692,33 +719,6 @@
    "kind": "short",
    "views": 110510,
    "excerpt": ""
-  },
-  {
-   "id": "f0DIFlV1ah8",
-   "title": "0レジェのオススメキャラ、結局コイツ",
-   "published": "2026-11-16T03:00:27+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 35189,
-   "excerpt": ""
-  },
-  {
-   "id": "Pspfab2obNw",
-   "title": "脱獄ネコにどんどん愛着が湧く男",
-   "published": "2026-11-15T05:53:02+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 33955,
-   "excerpt": ""
-  },
-  {
-   "id": "uqSXdX1_bIs",
-   "title": "無実の監獄冠3を一発クリア",
-   "published": "2026-11-15T05:22:11+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 126302,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -728,7 +728,7 @@
    "published": "2026-10-20T03:34:22+00:00",
    "short": false,
    "kind": "live",
-   "views": 1030,
+   "views": 1031,
    "excerpt": ""
   },
   {
@@ -737,7 +737,7 @@
    "published": "2026-10-18T15:20:24+00:00",
    "short": false,
    "kind": "live",
-   "views": 577,
+   "views": 578,
    "excerpt": "ポケモン金で止まっています！ほぼほぼ何も知りません！初見楽しみます！！"
   },
   {
