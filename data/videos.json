@@ -1,12 +1,57 @@
 {
  "videos": [
   {
+   "id": "sQ76vqEHQT4",
+   "title": "カオランとの戯れ",
+   "published": "2026-12-09T10:36:46+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 4054,
+   "excerpt": ""
+  },
+  {
+   "id": "dTK_E0BWAJ0",
+   "title": "ルガ族の未来",
+   "published": "2026-12-09T10:09:20+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 1438,
+   "excerpt": ""
+  },
+  {
+   "id": "XftROqsWXkE",
+   "title": "ムートの本能玉は？",
+   "published": "2026-12-09T09:17:02+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 6396,
+   "excerpt": ""
+  },
+  {
+   "id": "K2fH4Q9OcNU",
+   "title": "レイカの本能玉は？",
+   "published": "2026-12-09T08:23:42+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 2335,
+   "excerpt": ""
+  },
+  {
+   "id": "VqmPDbgDpYI",
+   "title": "伊達ちゃんの本能玉は？",
+   "published": "2026-12-09T07:53:21+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 2504,
+   "excerpt": ""
+  },
+  {
    "id": "oqw5jfhrCgs",
    "title": "カイの本能玉は？",
    "published": "2026-12-08T06:55:22+00:00",
    "short": true,
    "kind": "short",
-   "views": 16068,
+   "views": 17654,
    "excerpt": ""
   },
   {
@@ -15,7 +60,7 @@
    "published": "2026-12-08T06:35:10+00:00",
    "short": true,
    "kind": "short",
-   "views": 11339,
+   "views": 13173,
    "excerpt": ""
   },
   {
@@ -24,7 +69,7 @@
    "published": "2026-12-08T05:20:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 36004,
+   "views": 40470,
    "excerpt": ""
   },
   {
@@ -33,7 +78,7 @@
    "published": "2026-12-08T00:05:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 8135,
+   "views": 8572,
    "excerpt": ""
   },
   {
@@ -42,7 +87,7 @@
    "published": "2026-12-07T23:00:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 13167,
+   "views": 13875,
    "excerpt": ""
   },
   {
@@ -51,7 +96,7 @@
    "published": "2026-12-06T08:25:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 10536,
+   "views": 10674,
    "excerpt": ""
   },
   {
@@ -60,7 +105,7 @@
    "published": "2026-12-06T06:54:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 15462,
+   "views": 15585,
    "excerpt": ""
   },
   {
@@ -69,7 +114,7 @@
    "published": "2026-12-06T06:23:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 10804,
+   "views": 10886,
    "excerpt": ""
   },
   {
@@ -78,7 +123,7 @@
    "published": "2026-12-06T05:37:48+00:00",
    "short": true,
    "kind": "short",
-   "views": 21985,
+   "views": 22146,
    "excerpt": ""
   },
   {
@@ -87,7 +132,7 @@
    "published": "2026-12-05T02:00:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 32782,
+   "views": 33041,
    "excerpt": ""
   },
   {
@@ -240,7 +285,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 37104,
+   "views": 37319,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -674,51 +719,6 @@
    "kind": "short",
    "views": 29521,
    "excerpt": ""
-  },
-  {
-   "id": "77COaMeNnT8",
-   "title": "雑談【にゃんこ大戦争】",
-   "published": "2026-11-17T10:11:29+00:00",
-   "short": false,
-   "kind": "live",
-   "views": 1216,
-   "excerpt": "生配信中によくいただく質問と、その回答をまとめています！"
-  },
-  {
-   "id": "Z4cXtt5ukd8",
-   "title": "逆カバ雑談【にゃんこ大戦争】",
-   "published": "2026-11-16T08:09:59+00:00",
-   "short": false,
-   "kind": "live",
-   "views": 5929,
-   "excerpt": "・道義（道徳、モラル、配慮、いわゆる人としての部分）"
-  },
-  {
-   "id": "cfsvEQNdhyM",
-   "title": "どのステージが難しかった？",
-   "published": "2026-11-16T06:30:17+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 24921,
-   "excerpt": ""
-  },
-  {
-   "id": "1G7YZJ8g7o4",
-   "title": "限定キャラってLv.60にした方が良いの？",
-   "published": "2026-11-16T05:23:18+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 58026,
-   "excerpt": ""
-  },
-  {
-   "id": "0xicoRLMq04",
-   "title": "どれ育てる？ハヤブサ、黒フォノウ、黒ルナ、黒ルーノ",
-   "published": "2026-11-16T03:30:56+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 110510,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1820,
+   "views": 1819,
    "excerpt": ""
   },
   {
@@ -854,7 +854,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3274,
+   "views": 3273,
    "excerpt": ""
   },
   {
