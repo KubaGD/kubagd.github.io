@@ -1,12 +1,30 @@
 {
  "videos": [
   {
+   "id": "41nZhs7kcEE",
+   "title": "スペクトルキャットは得意属性にマジで負けない",
+   "published": "2026-12-10T10:36:28+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 20053,
+   "excerpt": ""
+  },
+  {
+   "id": "uykgHRuWXDA",
+   "title": "ルガ族全員に超賢者特効がついたら？",
+   "published": "2026-12-10T08:55:56+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 5964,
+   "excerpt": ""
+  },
+  {
    "id": "sQ76vqEHQT4",
    "title": "カオランとの戯れ",
    "published": "2026-12-09T10:36:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 32268,
+   "views": 39419,
    "excerpt": ""
   },
   {
@@ -15,7 +33,7 @@
    "published": "2026-12-09T10:09:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 7093,
+   "views": 10175,
    "excerpt": ""
   },
   {
@@ -24,7 +42,7 @@
    "published": "2026-12-09T09:17:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 38810,
+   "views": 43892,
    "excerpt": ""
   },
   {
@@ -33,7 +51,7 @@
    "published": "2026-12-09T08:23:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 5809,
+   "views": 8244,
    "excerpt": ""
   },
   {
@@ -42,7 +60,7 @@
    "published": "2026-12-09T07:53:21+00:00",
    "short": true,
    "kind": "short",
-   "views": 6434,
+   "views": 9005,
    "excerpt": ""
   },
   {
@@ -51,7 +69,7 @@
    "published": "2026-12-08T06:55:22+00:00",
    "short": true,
    "kind": "short",
-   "views": 18298,
+   "views": 18873,
    "excerpt": ""
   },
   {
@@ -60,7 +78,7 @@
    "published": "2026-12-08T06:35:10+00:00",
    "short": true,
    "kind": "short",
-   "views": 13693,
+   "views": 14146,
    "excerpt": ""
   },
   {
@@ -69,7 +87,7 @@
    "published": "2026-12-08T05:20:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 43055,
+   "views": 45536,
    "excerpt": ""
   },
   {
@@ -78,7 +96,7 @@
    "published": "2026-12-08T00:05:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 9160,
+   "views": 9564,
    "excerpt": ""
   },
   {
@@ -87,7 +105,7 @@
    "published": "2026-12-07T23:00:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 14525,
+   "views": 15210,
    "excerpt": ""
   },
   {
@@ -96,7 +114,7 @@
    "published": "2026-12-06T08:25:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 10955,
+   "views": 11236,
    "excerpt": ""
   },
   {
@@ -105,7 +123,7 @@
    "published": "2026-12-06T06:54:45+00:00",
    "short": true,
    "kind": "short",
-   "views": 15846,
+   "views": 16039,
    "excerpt": ""
   },
   {
@@ -114,7 +132,7 @@
    "published": "2026-12-06T06:23:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 11145,
+   "views": 11360,
    "excerpt": ""
   },
   {
@@ -285,7 +303,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 37564,
+   "views": 37831,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -701,24 +719,6 @@
    "kind": "short",
    "views": 39171,
    "excerpt": ""
-  },
-  {
-   "id": "VI2s7E0AcVw",
-   "title": "面白さ重視なら伊達ちゃんオススメ",
-   "published": "2026-11-18T05:42:25+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 11829,
-   "excerpt": ""
-  },
-  {
-   "id": "N-dwxTqzDEs",
-   "title": "サンディアはみんな持ってほしい",
-   "published": "2026-11-18T05:02:53+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 29521,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -746,7 +746,7 @@
    "published": "2026-10-16T04:16:19+00:00",
    "short": false,
    "kind": "live",
-   "views": 1398,
+   "views": 1399,
    "excerpt": ""
   },
   {
@@ -854,7 +854,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3273,
+   "views": 3274,
    "excerpt": ""
   },
   {
