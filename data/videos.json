@@ -1,12 +1,48 @@
 {
  "videos": [
   {
+   "id": "W6n1DqVMAIk",
+   "title": "久しぶりに初心の間を開いたら…",
+   "published": "2026-12-11T05:57:59+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 1558,
+   "excerpt": ""
+  },
+  {
+   "id": "i0DzLbqC3VI",
+   "title": "データベースがヤバすぎる",
+   "published": "2026-12-11T05:40:03+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 6766,
+   "excerpt": ""
+  },
+  {
+   "id": "YWtR2RkZeBI",
+   "title": "カイ、グラヴィティー、コスモ、どれ育てるか？",
+   "published": "2026-12-11T04:37:46+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 5572,
+   "excerpt": ""
+  },
+  {
+   "id": "nNfDOOxVtB8",
+   "title": "前田の超本能",
+   "published": "2026-12-11T03:40:55+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 2269,
+   "excerpt": ""
+  },
+  {
    "id": "41nZhs7kcEE",
    "title": "スペクトルキャットは得意属性にマジで負けない",
    "published": "2026-12-10T10:36:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 20053,
+   "views": 32340,
    "excerpt": ""
   },
   {
@@ -15,7 +51,7 @@
    "published": "2026-12-10T08:55:56+00:00",
    "short": true,
    "kind": "short",
-   "views": 5964,
+   "views": 8570,
    "excerpt": ""
   },
   {
@@ -24,7 +60,7 @@
    "published": "2026-12-09T10:36:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 39419,
+   "views": 41431,
    "excerpt": ""
   },
   {
@@ -33,7 +69,7 @@
    "published": "2026-12-09T10:09:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 10175,
+   "views": 11597,
    "excerpt": ""
   },
   {
@@ -42,7 +78,7 @@
    "published": "2026-12-09T09:17:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 43892,
+   "views": 45037,
    "excerpt": ""
   },
   {
@@ -51,7 +87,7 @@
    "published": "2026-12-09T08:23:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 8244,
+   "views": 8679,
    "excerpt": ""
   },
   {
@@ -60,7 +96,7 @@
    "published": "2026-12-09T07:53:21+00:00",
    "short": true,
    "kind": "short",
-   "views": 9005,
+   "views": 9205,
    "excerpt": ""
   },
   {
@@ -69,7 +105,7 @@
    "published": "2026-12-08T06:55:22+00:00",
    "short": true,
    "kind": "short",
-   "views": 18873,
+   "views": 19111,
    "excerpt": ""
   },
   {
@@ -78,7 +114,7 @@
    "published": "2026-12-08T06:35:10+00:00",
    "short": true,
    "kind": "short",
-   "views": 14146,
+   "views": 14455,
    "excerpt": ""
   },
   {
@@ -87,7 +123,7 @@
    "published": "2026-12-08T05:20:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 45536,
+   "views": 46814,
    "excerpt": ""
   },
   {
@@ -96,7 +132,7 @@
    "published": "2026-12-08T00:05:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 9564,
+   "views": 9802,
    "excerpt": ""
   },
   {
@@ -303,7 +339,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 37831,
+   "views": 38174,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -682,42 +718,6 @@
    "short": true,
    "kind": "short",
    "views": 38134,
-   "excerpt": ""
-  },
-  {
-   "id": "Td6vKjEA5ho",
-   "title": "相性が良すぎる",
-   "published": "2026-11-19T02:16:10+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 23897,
-   "excerpt": ""
-  },
-  {
-   "id": "GgUMOylq-uM",
-   "title": "ヴァルキリー、ムート、本能解放への道の記憶がない",
-   "published": "2026-11-19T00:26:24+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 49587,
-   "excerpt": ""
-  },
-  {
-   "id": "jDw5PdXo1DY",
-   "title": "バトル中にコメントを拾わない理由",
-   "published": "2026-11-18T07:13:42+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 19804,
-   "excerpt": ""
-  },
-  {
-   "id": "dXnPKpj13YA",
-   "title": "ギガパルドが強すぎる",
-   "published": "2026-11-18T06:08:53+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 39171,
    "excerpt": ""
   }
  ],
