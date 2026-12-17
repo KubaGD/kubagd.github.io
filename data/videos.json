@@ -1,12 +1,21 @@
 {
  "videos": [
   {
+   "id": "wiL10wfpcWo",
+   "title": "グラヴィティーとグランドンの違い",
+   "published": "2026-12-17T21:25:06+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 2807,
+   "excerpt": ""
+  },
+  {
    "id": "-Mnj720FmYk",
    "title": "対悪魔ならカイよりハヤブサ",
    "published": "2026-12-17T01:41:09+00:00",
    "short": true,
    "kind": "short",
-   "views": 21310,
+   "views": 22254,
    "excerpt": ""
   },
   {
@@ -15,7 +24,7 @@
    "published": "2026-12-16T08:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 47945,
+   "views": 48372,
    "excerpt": ""
   },
   {
@@ -24,7 +33,7 @@
    "published": "2026-12-16T02:44:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 32267,
+   "views": 32561,
    "excerpt": ""
   },
   {
@@ -33,7 +42,7 @@
    "published": "2026-12-16T00:04:54+00:00",
    "short": true,
    "kind": "short",
-   "views": 22553,
+   "views": 22750,
    "excerpt": ""
   },
   {
@@ -51,7 +60,7 @@
    "published": "2026-12-15T08:01:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 50433,
+   "views": 50957,
    "excerpt": ""
   },
   {
@@ -60,7 +69,7 @@
    "published": "2026-12-15T07:39:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 13718,
+   "views": 13815,
    "excerpt": ""
   },
   {
@@ -69,7 +78,7 @@
    "published": "2026-12-15T07:14:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 8920,
+   "views": 9019,
    "excerpt": ""
   },
   {
@@ -78,7 +87,7 @@
    "published": "2026-12-15T05:47:25+00:00",
    "short": true,
    "kind": "short",
-   "views": 28470,
+   "views": 28915,
    "excerpt": ""
   },
   {
@@ -87,7 +96,7 @@
    "published": "2026-12-15T05:21:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 258855,
+   "views": 259856,
    "excerpt": ""
   },
   {
@@ -105,7 +114,7 @@
    "published": "2026-12-14T09:35:05+00:00",
    "short": true,
    "kind": "short",
-   "views": 27226,
+   "views": 27382,
    "excerpt": ""
   },
   {
@@ -114,7 +123,7 @@
    "published": "2026-12-14T08:50:15+00:00",
    "short": true,
    "kind": "short",
-   "views": 7873,
+   "views": 7928,
    "excerpt": ""
   },
   {
@@ -123,7 +132,7 @@
    "published": "2026-12-14T06:30:51+00:00",
    "short": true,
    "kind": "short",
-   "views": 10112,
+   "views": 10203,
    "excerpt": ""
   },
   {
@@ -141,7 +150,7 @@
    "published": "2026-12-13T06:56:27+00:00",
    "short": true,
    "kind": "short",
-   "views": 15422,
+   "views": 15567,
    "excerpt": ""
   },
   {
@@ -150,7 +159,7 @@
    "published": "2026-12-13T06:29:39+00:00",
    "short": true,
    "kind": "short",
-   "views": 24722,
+   "views": 24771,
    "excerpt": ""
   },
   {
@@ -564,7 +573,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 42025,
+   "views": 42102,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -710,15 +719,6 @@
    "kind": "live",
    "views": 8539,
    "excerpt": "（データベースを参照、ちなみに全884体）"
-  },
-  {
-   "id": "LB7lHqQSpis",
-   "title": "キャットマンは強い…だが…",
-   "published": "2026-11-25T10:47:59+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 15249,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1832,
+   "views": 1833,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2978,
+   "views": 2979,
    "excerpt": ""
   },
   {
