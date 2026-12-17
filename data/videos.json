@@ -1,12 +1,21 @@
 {
  "videos": [
   {
+   "id": "-Mnj720FmYk",
+   "title": "対悪魔ならカイよりハヤブサ",
+   "published": "2026-12-17T01:41:09+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 16755,
+   "excerpt": ""
+  },
+  {
    "id": "tg-dx8XsIvw",
    "title": "テツカッチンと目があった男",
    "published": "2026-12-16T08:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 35107,
+   "views": 45961,
    "excerpt": ""
   },
   {
@@ -15,7 +24,7 @@
    "published": "2026-12-16T02:44:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 24820,
+   "views": 31165,
    "excerpt": ""
   },
   {
@@ -24,7 +33,7 @@
    "published": "2026-12-16T00:04:54+00:00",
    "short": true,
    "kind": "short",
-   "views": 18119,
+   "views": 21730,
    "excerpt": ""
   },
   {
@@ -42,7 +51,7 @@
    "published": "2026-12-15T08:01:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 44733,
+   "views": 48395,
    "excerpt": ""
   },
   {
@@ -51,7 +60,7 @@
    "published": "2026-12-15T07:39:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 12698,
+   "views": 13399,
    "excerpt": ""
   },
   {
@@ -60,7 +69,7 @@
    "published": "2026-12-15T07:14:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 8277,
+   "views": 8631,
    "excerpt": ""
   },
   {
@@ -69,7 +78,7 @@
    "published": "2026-12-15T05:47:25+00:00",
    "short": true,
    "kind": "short",
-   "views": 22490,
+   "views": 26422,
    "excerpt": ""
   },
   {
@@ -78,7 +87,7 @@
    "published": "2026-12-15T05:21:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 230093,
+   "views": 249861,
    "excerpt": ""
   },
   {
@@ -96,7 +105,7 @@
    "published": "2026-12-14T09:35:05+00:00",
    "short": true,
    "kind": "short",
-   "views": 26626,
+   "views": 27094,
    "excerpt": ""
   },
   {
@@ -105,7 +114,7 @@
    "published": "2026-12-14T08:50:15+00:00",
    "short": true,
    "kind": "short",
-   "views": 7228,
+   "views": 7608,
    "excerpt": ""
   },
   {
@@ -114,7 +123,7 @@
    "published": "2026-12-14T06:30:51+00:00",
    "short": true,
    "kind": "short",
-   "views": 9564,
+   "views": 9930,
    "excerpt": ""
   },
   {
@@ -132,7 +141,7 @@
    "published": "2026-12-13T06:56:27+00:00",
    "short": true,
    "kind": "short",
-   "views": 14905,
+   "views": 15273,
    "excerpt": ""
   },
   {
@@ -141,7 +150,7 @@
    "published": "2026-12-13T06:29:39+00:00",
    "short": true,
    "kind": "short",
-   "views": 24196,
+   "views": 24536,
    "excerpt": ""
   },
   {
@@ -150,7 +159,7 @@
    "published": "2026-12-13T01:28:38+00:00",
    "short": true,
    "kind": "short",
-   "views": 25793,
+   "views": 26118,
    "excerpt": ""
   },
   {
@@ -555,7 +564,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 41551,
+   "views": 41857,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -710,15 +719,6 @@
    "kind": "short",
    "views": 15249,
    "excerpt": ""
-  },
-  {
-   "id": "Eo4K2AfPJMc",
-   "title": "攻略にアイテムを使うのはアリか無しか",
-   "published": "2026-11-25T10:34:26+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 11802,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1831,
+   "views": 1832,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2975,
+   "views": 2978,
    "excerpt": ""
   },
   {
@@ -872,7 +872,7 @@
    "published": "2026-07-09T23:00:12+00:00",
    "short": true,
    "kind": "short",
-   "views": 1627,
+   "views": 1628,
    "excerpt": ""
   },
   {
