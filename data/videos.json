@@ -1,6 +1,42 @@
 {
  "videos": [
   {
+   "id": "jEt6kLMSfcI",
+   "title": "NPがあってハヤブサの育成で迷っている人へ",
+   "published": "2026-12-20T05:19:58+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 1462,
+   "excerpt": ""
+  },
+  {
+   "id": "KbQK0a5XRTg",
+   "title": "シリウスの強さが分かりません",
+   "published": "2026-12-20T05:13:24+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 1834,
+   "excerpt": ""
+  },
+  {
+   "id": "yrBY3xX6h_Q",
+   "title": "キャットマン、外しすぎ",
+   "published": "2026-12-20T04:32:51+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 4886,
+   "excerpt": ""
+  },
+  {
+   "id": "VINbIfm9YjQ",
+   "title": "このキャラは強いと思った当時の話",
+   "published": "2026-12-20T04:10:01+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 5407,
+   "excerpt": ""
+  },
+  {
    "id": "MDkd7SNi9ek",
    "title": "14周年 ファイナルと言ったらファイナル【にゃんこ大戦争】",
    "published": "2026-12-19T10:50:52+00:00",
@@ -15,7 +51,7 @@
    "published": "2026-12-19T08:33:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 11797,
+   "views": 13114,
    "excerpt": ""
   },
   {
@@ -24,7 +60,7 @@
    "published": "2026-12-19T08:04:30+00:00",
    "short": true,
    "kind": "short",
-   "views": 8012,
+   "views": 11851,
    "excerpt": ""
   },
   {
@@ -33,7 +69,7 @@
    "published": "2026-12-19T07:08:39+00:00",
    "short": true,
    "kind": "short",
-   "views": 32695,
+   "views": 36320,
    "excerpt": ""
   },
   {
@@ -42,7 +78,7 @@
    "published": "2026-12-19T02:34:31+00:00",
    "short": true,
    "kind": "short",
-   "views": 9194,
+   "views": 9739,
    "excerpt": ""
   },
   {
@@ -60,7 +96,7 @@
    "published": "2026-12-18T07:35:56+00:00",
    "short": true,
    "kind": "short",
-   "views": 5539,
+   "views": 5652,
    "excerpt": ""
   },
   {
@@ -69,7 +105,7 @@
    "published": "2026-12-18T07:09:05+00:00",
    "short": true,
    "kind": "short",
-   "views": 11243,
+   "views": 11394,
    "excerpt": ""
   },
   {
@@ -78,7 +114,7 @@
    "published": "2026-12-17T21:25:06+00:00",
    "short": true,
    "kind": "short",
-   "views": 44852,
+   "views": 46199,
    "excerpt": ""
   },
   {
@@ -87,7 +123,7 @@
    "published": "2026-12-17T01:41:09+00:00",
    "short": true,
    "kind": "short",
-   "views": 27314,
+   "views": 27726,
    "excerpt": ""
   },
   {
@@ -96,7 +132,7 @@
    "published": "2026-12-16T08:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 54697,
+   "views": 55035,
    "excerpt": ""
   },
   {
@@ -105,7 +141,7 @@
    "published": "2026-12-16T02:44:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 35948,
+   "views": 36072,
    "excerpt": ""
   },
   {
@@ -114,7 +150,7 @@
    "published": "2026-12-16T00:04:54+00:00",
    "short": true,
    "kind": "short",
-   "views": 25416,
+   "views": 25451,
    "excerpt": ""
   },
   {
@@ -645,7 +681,7 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 42845,
+   "views": 42932,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
   },
   {
@@ -682,42 +718,6 @@
    "short": true,
    "kind": "short",
    "views": 62575,
-   "excerpt": ""
-  },
-  {
-   "id": "IV1dtGrzxbs",
-   "title": "シリウスの良さは？",
-   "published": "2026-11-28T23:00:10+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 17666,
-   "excerpt": ""
-  },
-  {
-   "id": "hjmV-9dwxBo",
-   "title": "サンディアは持っておいた方が良い",
-   "published": "2026-11-28T05:07:50+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 14005,
-   "excerpt": ""
-  },
-  {
-   "id": "ISvCelhr0SQ",
-   "title": "ディオラムスを宣伝する男",
-   "published": "2026-11-28T04:42:28+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 16156,
-   "excerpt": ""
-  },
-  {
-   "id": "uy-k4yi9jZ0",
-   "title": "エターニスはクレイG？",
-   "published": "2026-11-27T22:28:08+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 61235,
    "excerpt": ""
   }
  ],
