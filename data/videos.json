@@ -1,12 +1,21 @@
 {
  "videos": [
   {
+   "id": "utb8rq09FOw",
+   "title": "困ったときのワンピース",
+   "published": "2026-12-21T09:50:46+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 5904,
+   "excerpt": ""
+  },
+  {
    "id": "QNn_OmXCwNk",
    "title": "白ルーノ、企画から追放",
    "published": "2026-12-21T08:49:04+00:00",
    "short": true,
    "kind": "short",
-   "views": 319,
+   "views": 46457,
    "excerpt": ""
   },
   {
@@ -15,7 +24,7 @@
    "published": "2026-12-21T08:07:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 2015,
+   "views": 14494,
    "excerpt": ""
   },
   {
@@ -24,7 +33,7 @@
    "published": "2026-12-21T06:50:15+00:00",
    "short": true,
    "kind": "short",
-   "views": 3132,
+   "views": 9386,
    "excerpt": ""
   },
   {
@@ -33,7 +42,7 @@
    "published": "2026-12-20T05:19:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 23158,
+   "views": 25750,
    "excerpt": ""
   },
   {
@@ -42,7 +51,7 @@
    "published": "2026-12-20T05:13:24+00:00",
    "short": true,
    "kind": "short",
-   "views": 15496,
+   "views": 16090,
    "excerpt": ""
   },
   {
@@ -51,7 +60,7 @@
    "published": "2026-12-20T04:32:51+00:00",
    "short": true,
    "kind": "short",
-   "views": 69482,
+   "views": 73458,
    "excerpt": ""
   },
   {
@@ -60,7 +69,7 @@
    "published": "2026-12-20T04:10:01+00:00",
    "short": true,
    "kind": "short",
-   "views": 62036,
+   "views": 66314,
    "excerpt": ""
   },
   {
@@ -78,7 +87,7 @@
    "published": "2026-12-19T08:33:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 15426,
+   "views": 15851,
    "excerpt": ""
   },
   {
@@ -87,7 +96,7 @@
    "published": "2026-12-19T08:04:30+00:00",
    "short": true,
    "kind": "short",
-   "views": 15317,
+   "views": 15638,
    "excerpt": ""
   },
   {
@@ -96,7 +105,7 @@
    "published": "2026-12-19T07:08:39+00:00",
    "short": true,
    "kind": "short",
-   "views": 40982,
+   "views": 41729,
    "excerpt": ""
   },
   {
@@ -105,7 +114,7 @@
    "published": "2026-12-19T02:34:31+00:00",
    "short": true,
    "kind": "short",
-   "views": 10790,
+   "views": 11101,
    "excerpt": ""
   },
   {
@@ -123,7 +132,7 @@
    "published": "2026-12-18T07:35:56+00:00",
    "short": true,
    "kind": "short",
-   "views": 6658,
+   "views": 6935,
    "excerpt": ""
   },
   {
@@ -132,7 +141,7 @@
    "published": "2026-12-18T07:09:05+00:00",
    "short": true,
    "kind": "short",
-   "views": 12480,
+   "views": 12833,
    "excerpt": ""
   },
   {
@@ -141,7 +150,7 @@
    "published": "2026-12-17T21:25:06+00:00",
    "short": true,
    "kind": "short",
-   "views": 50804,
+   "views": 52939,
    "excerpt": ""
   },
   {
@@ -708,17 +717,8 @@
    "published": "2026-11-30T06:00:14+00:00",
    "short": false,
    "kind": "video",
-   "views": 43391,
+   "views": 43558,
    "excerpt": "投票してくださった方々本当にありがとうございました！おかげで面白いものが出来上がりました！また2027年にお会いしましょう！！"
-  },
-  {
-   "id": "AiiO00xnBwE",
-   "title": "エターニスやっぱりもどかしい",
-   "published": "2026-11-29T00:50:50+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 23729,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -845,7 +845,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6216,
+   "views": 6217,
    "excerpt": ""
   },
   {
@@ -854,7 +854,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3277,
+   "views": 3278,
    "excerpt": ""
   },
   {
@@ -917,7 +917,7 @@
    "published": "2026-02-10T10:00:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 734,
+   "views": 736,
    "excerpt": ""
   },
   {
@@ -926,7 +926,7 @@
    "published": "2026-02-09T15:47:47+00:00",
    "short": true,
    "kind": "short",
-   "views": 1867,
+   "views": 1868,
    "excerpt": ""
   },
   {
@@ -935,7 +935,7 @@
    "published": "2025-08-29T17:40:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 626,
+   "views": 628,
    "excerpt": ""
   },
   {
@@ -944,7 +944,7 @@
    "published": "2025-08-29T14:54:35+00:00",
    "short": true,
    "kind": "short",
-   "views": 2029,
+   "views": 2030,
    "excerpt": ""
   },
   {
@@ -953,7 +953,7 @@
    "published": "2024-12-04T20:25:00+00:00",
    "short": true,
    "kind": "short",
-   "views": 871,
+   "views": 872,
    "excerpt": ""
   },
   {
@@ -962,7 +962,7 @@
    "published": "2024-11-13T10:01:03+00:00",
    "short": true,
    "kind": "short",
-   "views": 3607,
+   "views": 3608,
    "excerpt": ""
   },
   {
