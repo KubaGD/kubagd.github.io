@@ -1,12 +1,39 @@
 {
  "videos": [
   {
+   "id": "1drBqMmKF-s",
+   "title": "NPをゲットできるところが増えると…",
+   "published": "2026-12-22T05:57:28+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 3224,
+   "excerpt": ""
+  },
+  {
+   "id": "4G_ukuWgKSU",
+   "title": "異界にゃんこ塔30階でヒリつく男",
+   "published": "2026-12-22T05:33:53+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 5093,
+   "excerpt": ""
+  },
+  {
+   "id": "b61Q20eFLiw",
+   "title": "異界にゃんこ塔25階でヒリつく男",
+   "published": "2026-12-22T04:05:29+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 6021,
+   "excerpt": ""
+  },
+  {
    "id": "OcVsAowcQ9o",
    "title": "コラボキャラの第一形態と第二形態について",
    "published": "2026-12-21T21:56:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 6127,
+   "views": 12573,
    "excerpt": ""
   },
   {
@@ -15,7 +42,7 @@
    "published": "2026-12-21T09:50:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 6950,
+   "views": 7900,
    "excerpt": ""
   },
   {
@@ -24,7 +51,7 @@
    "published": "2026-12-21T08:49:04+00:00",
    "short": true,
    "kind": "short",
-   "views": 54854,
+   "views": 61420,
    "excerpt": ""
   },
   {
@@ -33,7 +60,7 @@
    "published": "2026-12-21T08:07:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 16305,
+   "views": 18232,
    "excerpt": ""
   },
   {
@@ -42,7 +69,7 @@
    "published": "2026-12-21T06:50:15+00:00",
    "short": true,
    "kind": "short",
-   "views": 10016,
+   "views": 11010,
    "excerpt": ""
   },
   {
@@ -51,7 +78,7 @@
    "published": "2026-12-20T05:19:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 26154,
+   "views": 26879,
    "excerpt": ""
   },
   {
@@ -60,7 +87,7 @@
    "published": "2026-12-20T05:13:24+00:00",
    "short": true,
    "kind": "short",
-   "views": 16199,
+   "views": 16600,
    "excerpt": ""
   },
   {
@@ -69,7 +96,7 @@
    "published": "2026-12-20T04:32:51+00:00",
    "short": true,
    "kind": "short",
-   "views": 74226,
+   "views": 76024,
    "excerpt": ""
   },
   {
@@ -78,7 +105,7 @@
    "published": "2026-12-20T04:10:01+00:00",
    "short": true,
    "kind": "short",
-   "views": 67283,
+   "views": 69006,
    "excerpt": ""
   },
   {
@@ -96,7 +123,7 @@
    "published": "2026-12-19T08:33:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 15977,
+   "views": 16178,
    "excerpt": ""
   },
   {
@@ -105,7 +132,7 @@
    "published": "2026-12-19T08:04:30+00:00",
    "short": true,
    "kind": "short",
-   "views": 15764,
+   "views": 15899,
    "excerpt": ""
   },
   {
@@ -114,7 +141,7 @@
    "published": "2026-12-19T07:08:39+00:00",
    "short": true,
    "kind": "short",
-   "views": 41959,
+   "views": 42317,
    "excerpt": ""
   },
   {
@@ -691,33 +718,6 @@
    "short": true,
    "kind": "short",
    "views": 29496,
-   "excerpt": ""
-  },
-  {
-   "id": "-XmSXlNLvIg",
-   "title": "かぐやひめとヴェルヴェーヌについて",
-   "published": "2026-12-01T05:48:37+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 52415,
-   "excerpt": ""
-  },
-  {
-   "id": "9IkScMfDsHg",
-   "title": "サンディアが強すぎる",
-   "published": "2026-12-01T04:55:17+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 31374,
-   "excerpt": ""
-  },
-  {
-   "id": "8sFY5kcYRDc",
-   "title": "メタルに困っているなら対メタルの育成を優先すべき",
-   "published": "2026-11-30T12:24:14+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 22187,
    "excerpt": ""
   }
  ],
