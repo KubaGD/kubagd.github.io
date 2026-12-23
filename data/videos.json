@@ -1,6 +1,15 @@
 {
  "videos": [
   {
+   "id": "nOfdo3BxqNk",
+   "title": "にゃんま第一形態がさすがに弱すぎる",
+   "published": "2026-12-23T22:44:42+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 719,
+   "excerpt": ""
+  },
+  {
    "id": "gbia5Kh3G0o",
    "title": "【最終回】異界にゃんこ塔×脱獄バージョン【にゃんこ大戦争】",
    "published": "2026-12-23T09:03:27+00:00",
@@ -15,7 +24,7 @@
    "published": "2026-12-23T07:53:23+00:00",
    "short": true,
    "kind": "short",
-   "views": 23995,
+   "views": 28288,
    "excerpt": ""
   },
   {
@@ -24,7 +33,7 @@
    "published": "2026-12-23T07:29:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 1520,
+   "views": 1677,
    "excerpt": ""
   },
   {
@@ -33,7 +42,7 @@
    "published": "2026-12-23T06:17:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 9676,
+   "views": 11097,
    "excerpt": ""
   },
   {
@@ -42,7 +51,7 @@
    "published": "2026-12-22T05:57:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 13041,
+   "views": 13268,
    "excerpt": ""
   },
   {
@@ -51,7 +60,7 @@
    "published": "2026-12-22T05:33:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 30518,
+   "views": 30889,
    "excerpt": ""
   },
   {
@@ -60,7 +69,7 @@
    "published": "2026-12-22T04:05:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 18189,
+   "views": 18317,
    "excerpt": ""
   },
   {
@@ -69,7 +78,7 @@
    "published": "2026-12-21T21:56:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 16480,
+   "views": 16604,
    "excerpt": ""
   },
   {
@@ -78,7 +87,7 @@
    "published": "2026-12-21T09:50:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 9636,
+   "views": 9742,
    "excerpt": ""
   },
   {
@@ -87,7 +96,7 @@
    "published": "2026-12-21T08:49:04+00:00",
    "short": true,
    "kind": "short",
-   "views": 74629,
+   "views": 75113,
    "excerpt": ""
   },
   {
@@ -96,7 +105,7 @@
    "published": "2026-12-21T08:07:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 20588,
+   "views": 20699,
    "excerpt": ""
   },
   {
@@ -105,7 +114,7 @@
    "published": "2026-12-21T06:50:15+00:00",
    "short": true,
    "kind": "short",
-   "views": 13227,
+   "views": 13335,
    "excerpt": ""
   },
   {
@@ -114,7 +123,7 @@
    "published": "2026-12-20T05:19:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 28662,
+   "views": 28909,
    "excerpt": ""
   },
   {
@@ -123,7 +132,7 @@
    "published": "2026-12-20T05:13:24+00:00",
    "short": true,
    "kind": "short",
-   "views": 17935,
+   "views": 18055,
    "excerpt": ""
   },
   {
@@ -132,7 +141,7 @@
    "published": "2026-12-20T04:32:51+00:00",
    "short": true,
    "kind": "short",
-   "views": 81499,
+   "views": 81871,
    "excerpt": ""
   },
   {
@@ -710,15 +719,6 @@
    "kind": "short",
    "views": 32737,
    "excerpt": ""
-  },
-  {
-   "id": "KKPhDhhpcJo",
-   "title": "14周年【にゃんこ大戦争】",
-   "published": "2026-12-02T13:33:15+00:00",
-   "short": false,
-   "kind": "live",
-   "views": 1999,
-   "excerpt": "生配信中によくいただく質問と、その回答をまとめています！"
   }
  ],
  "sub": [
@@ -989,7 +989,7 @@
    "published": "2024-10-15T10:00:25+00:00",
    "short": true,
    "kind": "short",
-   "views": 130,
+   "views": 131,
    "excerpt": ""
   }
  ]
