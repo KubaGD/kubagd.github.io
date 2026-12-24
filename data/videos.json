@@ -1,12 +1,21 @@
 {
  "videos": [
   {
+   "id": "wmVFupSwTPg",
+   "title": "にゃんまを1から楽しむ男",
+   "published": "2026-12-24T07:51:49+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 10317,
+   "excerpt": ""
+  },
+  {
    "id": "nOfdo3BxqNk",
    "title": "にゃんま第一形態がさすがに弱すぎる",
    "published": "2026-12-23T22:44:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 719,
+   "views": 59711,
    "excerpt": ""
   },
   {
@@ -24,7 +33,7 @@
    "published": "2026-12-23T07:53:23+00:00",
    "short": true,
    "kind": "short",
-   "views": 28288,
+   "views": 35079,
    "excerpt": ""
   },
   {
@@ -33,7 +42,7 @@
    "published": "2026-12-23T07:29:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 1677,
+   "views": 2447,
    "excerpt": ""
   },
   {
@@ -42,7 +51,7 @@
    "published": "2026-12-23T06:17:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 11097,
+   "views": 16153,
    "excerpt": ""
   },
   {
@@ -51,7 +60,7 @@
    "published": "2026-12-22T05:57:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 13268,
+   "views": 14249,
    "excerpt": ""
   },
   {
@@ -60,7 +69,7 @@
    "published": "2026-12-22T05:33:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 30889,
+   "views": 32402,
    "excerpt": ""
   },
   {
@@ -69,7 +78,7 @@
    "published": "2026-12-22T04:05:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 18317,
+   "views": 18785,
    "excerpt": ""
   },
   {
@@ -78,7 +87,7 @@
    "published": "2026-12-21T21:56:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 16604,
+   "views": 17024,
    "excerpt": ""
   },
   {
@@ -87,7 +96,7 @@
    "published": "2026-12-21T09:50:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 9742,
+   "views": 10121,
    "excerpt": ""
   },
   {
@@ -96,7 +105,7 @@
    "published": "2026-12-21T08:49:04+00:00",
    "short": true,
    "kind": "short",
-   "views": 75113,
+   "views": 77567,
    "excerpt": ""
   },
   {
@@ -105,7 +114,7 @@
    "published": "2026-12-21T08:07:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 20699,
+   "views": 21076,
    "excerpt": ""
   },
   {
@@ -114,7 +123,7 @@
    "published": "2026-12-21T06:50:15+00:00",
    "short": true,
    "kind": "short",
-   "views": 13335,
+   "views": 14095,
    "excerpt": ""
   },
   {
@@ -123,7 +132,7 @@
    "published": "2026-12-20T05:19:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 28909,
+   "views": 29327,
    "excerpt": ""
   },
   {
@@ -132,7 +141,7 @@
    "published": "2026-12-20T05:13:24+00:00",
    "short": true,
    "kind": "short",
-   "views": 18055,
+   "views": 18356,
    "excerpt": ""
   },
   {
@@ -710,15 +719,6 @@
    "kind": "short",
    "views": 56219,
    "excerpt": ""
-  },
-  {
-   "id": "gANBgSPuaZg",
-   "title": "イザナギはアマテラスの上位互換なのか？",
-   "published": "2026-12-03T07:29:31+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 32737,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -728,7 +728,7 @@
    "published": "2026-10-20T03:34:22+00:00",
    "short": false,
    "kind": "live",
-   "views": 1044,
+   "views": 1050,
    "excerpt": ""
   },
   {
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1838,
+   "views": 1840,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2981,
+   "views": 2983,
    "excerpt": ""
   },
   {
@@ -854,7 +854,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3278,
+   "views": 3279,
    "excerpt": ""
   },
   {
@@ -872,7 +872,7 @@
    "published": "2026-07-09T23:00:12+00:00",
    "short": true,
    "kind": "short",
-   "views": 1628,
+   "views": 1629,
    "excerpt": ""
   },
   {
@@ -881,7 +881,7 @@
    "published": "2026-07-09T23:00:00+00:00",
    "short": true,
    "kind": "short",
-   "views": 2784,
+   "views": 2785,
    "excerpt": ""
   },
   {
@@ -917,7 +917,7 @@
    "published": "2026-02-10T10:00:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 738,
+   "views": 741,
    "excerpt": ""
   },
   {
@@ -926,7 +926,7 @@
    "published": "2026-02-09T15:47:47+00:00",
    "short": true,
    "kind": "short",
-   "views": 1868,
+   "views": 1873,
    "excerpt": ""
   },
   {
