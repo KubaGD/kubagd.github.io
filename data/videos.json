@@ -1,12 +1,21 @@
 {
  "videos": [
   {
+   "id": "RbPQlvJHfsI",
+   "title": "異界にゃんこ塔50階 勝利に驚く男",
+   "published": "2026-12-25T08:05:18+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 29269,
+   "excerpt": ""
+  },
+  {
    "id": "wmVFupSwTPg",
    "title": "にゃんまを1から楽しむ男",
    "published": "2026-12-24T07:51:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 36480,
+   "views": 86806,
    "excerpt": ""
   },
   {
@@ -15,7 +24,7 @@
    "published": "2026-12-23T22:44:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 74450,
+   "views": 79195,
    "excerpt": ""
   },
   {
@@ -33,7 +42,7 @@
    "published": "2026-12-23T07:53:23+00:00",
    "short": true,
    "kind": "short",
-   "views": 38321,
+   "views": 42371,
    "excerpt": ""
   },
   {
@@ -42,7 +51,7 @@
    "published": "2026-12-23T07:29:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 2785,
+   "views": 3128,
    "excerpt": ""
   },
   {
@@ -51,7 +60,7 @@
    "published": "2026-12-23T06:17:44+00:00",
    "short": true,
    "kind": "short",
-   "views": 17956,
+   "views": 19737,
    "excerpt": ""
   },
   {
@@ -60,7 +69,7 @@
    "published": "2026-12-22T05:57:28+00:00",
    "short": true,
    "kind": "short",
-   "views": 14748,
+   "views": 15228,
    "excerpt": ""
   },
   {
@@ -69,7 +78,7 @@
    "published": "2026-12-22T05:33:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 33236,
+   "views": 33711,
    "excerpt": ""
   },
   {
@@ -78,7 +87,7 @@
    "published": "2026-12-22T04:05:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 19233,
+   "views": 19619,
    "excerpt": ""
   },
   {
@@ -87,7 +96,7 @@
    "published": "2026-12-21T21:56:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 17261,
+   "views": 17481,
    "excerpt": ""
   },
   {
@@ -96,7 +105,7 @@
    "published": "2026-12-21T09:50:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 10588,
+   "views": 11007,
    "excerpt": ""
   },
   {
@@ -105,7 +114,7 @@
    "published": "2026-12-21T08:49:04+00:00",
    "short": true,
    "kind": "short",
-   "views": 79380,
+   "views": 81083,
    "excerpt": ""
   },
   {
@@ -114,7 +123,7 @@
    "published": "2026-12-21T08:07:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 21325,
+   "views": 21566,
    "excerpt": ""
   },
   {
@@ -123,7 +132,7 @@
    "published": "2026-12-21T06:50:15+00:00",
    "short": true,
    "kind": "short",
-   "views": 14499,
+   "views": 15007,
    "excerpt": ""
   },
   {
@@ -132,7 +141,7 @@
    "published": "2026-12-20T05:19:58+00:00",
    "short": true,
    "kind": "short",
-   "views": 29737,
+   "views": 30268,
    "excerpt": ""
   },
   {
@@ -710,15 +719,6 @@
    "kind": "short",
    "views": 37258,
    "excerpt": ""
-  },
-  {
-   "id": "5iRWdZ516KQ",
-   "title": "イザナミは唯一無二のキャラ、その理由は…",
-   "published": "2026-12-03T08:07:56+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 56219,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1841,
+   "views": 1843,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2984,
+   "views": 2986,
    "excerpt": ""
   },
   {
@@ -845,7 +845,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6221,
+   "views": 6223,
    "excerpt": ""
   },
   {
@@ -854,7 +854,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3279,
+   "views": 3281,
    "excerpt": ""
   },
   {
@@ -872,7 +872,7 @@
    "published": "2026-07-09T23:00:12+00:00",
    "short": true,
    "kind": "short",
-   "views": 1629,
+   "views": 1630,
    "excerpt": ""
   },
   {
@@ -881,7 +881,7 @@
    "published": "2026-07-09T23:00:00+00:00",
    "short": true,
    "kind": "short",
-   "views": 2785,
+   "views": 2786,
    "excerpt": ""
   },
   {
@@ -917,7 +917,7 @@
    "published": "2026-02-10T10:00:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 741,
+   "views": 742,
    "excerpt": ""
   },
   {
@@ -926,7 +926,7 @@
    "published": "2026-02-09T15:47:47+00:00",
    "short": true,
    "kind": "short",
-   "views": 1873,
+   "views": 1875,
    "excerpt": ""
   },
   {
@@ -935,7 +935,7 @@
    "published": "2025-08-29T17:40:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 628,
+   "views": 630,
    "excerpt": ""
   },
   {
