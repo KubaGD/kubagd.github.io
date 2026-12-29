@@ -1,12 +1,21 @@
 {
  "videos": [
   {
+   "id": "UBgsK0eIC4Q",
+   "title": "にゃんこの対戦機能について",
+   "published": "2026-12-28T22:32:11+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 5691,
+   "excerpt": ""
+  },
+  {
    "id": "uRelzHWFa9w",
    "title": "最近限定キャラばかりで勝つ喜びが…",
    "published": "2026-12-28T07:17:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 18169,
+   "views": 20180,
    "excerpt": ""
   },
   {
@@ -15,7 +24,7 @@
    "published": "2026-12-28T05:35:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 41866,
+   "views": 46576,
    "excerpt": ""
   },
   {
@@ -24,7 +33,7 @@
    "published": "2026-12-28T05:28:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 12149,
+   "views": 13415,
    "excerpt": ""
   },
   {
@@ -33,7 +42,7 @@
    "published": "2026-12-28T05:12:19+00:00",
    "short": true,
    "kind": "short",
-   "views": 11488,
+   "views": 12766,
    "excerpt": ""
   },
   {
@@ -42,7 +51,7 @@
    "published": "2026-12-26T23:57:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 22804,
+   "views": 22946,
    "excerpt": ""
   },
   {
@@ -51,7 +60,7 @@
    "published": "2026-12-26T09:26:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 22172,
+   "views": 22268,
    "excerpt": ""
   },
   {
@@ -60,7 +69,7 @@
    "published": "2026-12-26T09:00:40+00:00",
    "short": true,
    "kind": "short",
-   "views": 7868,
+   "views": 8020,
    "excerpt": ""
   },
   {
@@ -69,7 +78,7 @@
    "published": "2026-12-26T08:51:55+00:00",
    "short": true,
    "kind": "short",
-   "views": 14987,
+   "views": 15116,
    "excerpt": ""
   },
   {
@@ -78,7 +87,7 @@
    "published": "2026-12-26T08:31:46+00:00",
    "short": true,
    "kind": "short",
-   "views": 40112,
+   "views": 40546,
    "excerpt": ""
   },
   {
@@ -87,7 +96,7 @@
    "published": "2026-12-25T08:05:18+00:00",
    "short": true,
    "kind": "short",
-   "views": 80899,
+   "views": 81232,
    "excerpt": ""
   },
   {
@@ -96,7 +105,7 @@
    "published": "2026-12-24T07:51:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 155974,
+   "views": 158551,
    "excerpt": ""
   },
   {
@@ -105,7 +114,7 @@
    "published": "2026-12-23T22:44:42+00:00",
    "short": true,
    "kind": "short",
-   "views": 85343,
+   "views": 85453,
    "excerpt": ""
   },
   {
@@ -123,7 +132,7 @@
    "published": "2026-12-23T07:53:23+00:00",
    "short": true,
    "kind": "short",
-   "views": 52234,
+   "views": 52569,
    "excerpt": ""
   },
   {
@@ -132,7 +141,7 @@
    "published": "2026-12-23T07:29:50+00:00",
    "short": true,
    "kind": "short",
-   "views": 4627,
+   "views": 4658,
    "excerpt": ""
   },
   {
@@ -710,15 +719,6 @@
    "kind": "short",
    "views": 11236,
    "excerpt": ""
-  },
-  {
-   "id": "73_c5vs9BV0",
-   "title": "武田の本能玉は？",
-   "published": "2026-12-06T06:54:45+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 16039,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -728,7 +728,7 @@
    "published": "2026-10-20T03:34:22+00:00",
    "short": false,
    "kind": "live",
-   "views": 1054,
+   "views": 1055,
    "excerpt": ""
   },
   {
@@ -845,7 +845,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6225,
+   "views": 6226,
    "excerpt": ""
   },
   {
@@ -881,7 +881,7 @@
    "published": "2026-07-09T23:00:00+00:00",
    "short": true,
    "kind": "short",
-   "views": 2787,
+   "views": 2788,
    "excerpt": ""
   },
   {
