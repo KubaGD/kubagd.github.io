@@ -1,12 +1,39 @@
 {
  "videos": [
   {
+   "id": "jkyCGroBlg0",
+   "title": "対アカンゾウ適正キャラ",
+   "published": "2026-12-30T13:43:21+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 5631,
+   "excerpt": ""
+  },
+  {
+   "id": "JyVcDKQ3hME",
+   "title": "上杉とクウ、育てるならどっち？",
+   "published": "2026-12-30T03:58:43+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 10784,
+   "excerpt": ""
+  },
+  {
+   "id": "oV1AVNDwSao",
+   "title": "最近のカメラについて",
+   "published": "2026-12-30T01:46:52+00:00",
+   "short": true,
+   "kind": "short",
+   "views": 43787,
+   "excerpt": ""
+  },
+  {
    "id": "X8ZWlUrJ6nk",
    "title": "伊達ちゃんに厳しい男",
    "published": "2026-12-29T10:24:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 15751,
+   "views": 20066,
    "excerpt": ""
   },
   {
@@ -15,7 +42,7 @@
    "published": "2026-12-29T06:32:27+00:00",
    "short": true,
    "kind": "short",
-   "views": 15216,
+   "views": 17595,
    "excerpt": ""
   },
   {
@@ -24,7 +51,7 @@
    "published": "2026-12-29T04:54:02+00:00",
    "short": true,
    "kind": "short",
-   "views": 6092,
+   "views": 7041,
    "excerpt": ""
   },
   {
@@ -33,7 +60,7 @@
    "published": "2026-12-28T22:32:11+00:00",
    "short": true,
    "kind": "short",
-   "views": 27318,
+   "views": 28875,
    "excerpt": ""
   },
   {
@@ -42,7 +69,7 @@
    "published": "2026-12-28T07:17:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 22515,
+   "views": 23255,
    "excerpt": ""
   },
   {
@@ -51,7 +78,7 @@
    "published": "2026-12-28T05:35:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 63950,
+   "views": 69173,
    "excerpt": ""
   },
   {
@@ -60,7 +87,7 @@
    "published": "2026-12-28T05:28:53+00:00",
    "short": true,
    "kind": "short",
-   "views": 16180,
+   "views": 17006,
    "excerpt": ""
   },
   {
@@ -69,7 +96,7 @@
    "published": "2026-12-28T05:12:19+00:00",
    "short": true,
    "kind": "short",
-   "views": 15150,
+   "views": 15894,
    "excerpt": ""
   },
   {
@@ -78,7 +105,7 @@
    "published": "2026-12-26T23:57:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 23929,
+   "views": 24509,
    "excerpt": ""
   },
   {
@@ -87,7 +114,7 @@
    "published": "2026-12-26T09:26:20+00:00",
    "short": true,
    "kind": "short",
-   "views": 22786,
+   "views": 23289,
    "excerpt": ""
   },
   {
@@ -96,7 +123,7 @@
    "published": "2026-12-26T09:00:40+00:00",
    "short": true,
    "kind": "short",
-   "views": 8566,
+   "views": 8922,
    "excerpt": ""
   },
   {
@@ -105,7 +132,7 @@
    "published": "2026-12-26T08:51:55+00:00",
    "short": true,
    "kind": "short",
-   "views": 16094,
+   "views": 16712,
    "excerpt": ""
   },
   {
@@ -692,33 +719,6 @@
    "kind": "short",
    "views": 9571,
    "excerpt": ""
-  },
-  {
-   "id": "oqw5jfhrCgs",
-   "title": "カイの本能玉は？",
-   "published": "2026-12-08T06:55:22+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 19481,
-   "excerpt": ""
-  },
-  {
-   "id": "o2F9TEqjzuE",
-   "title": "ハデスの本能玉は？",
-   "published": "2026-12-08T06:35:10+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 14816,
-   "excerpt": ""
-  },
-  {
-   "id": "rOyRJ68gbns",
-   "title": "このペンギンも相当ヤバいやつ",
-   "published": "2026-12-08T05:20:44+00:00",
-   "short": true,
-   "kind": "short",
-   "views": 48263,
-   "excerpt": ""
   }
  ],
  "sub": [
@@ -791,7 +791,7 @@
    "published": "2026-08-17T13:12:49+00:00",
    "short": true,
    "kind": "short",
-   "views": 1855,
+   "views": 1857,
    "excerpt": ""
   },
   {
@@ -836,7 +836,7 @@
    "published": "2026-07-12T22:30:16+00:00",
    "short": true,
    "kind": "short",
-   "views": 2999,
+   "views": 3002,
    "excerpt": ""
   },
   {
@@ -845,7 +845,7 @@
    "published": "2026-07-11T22:30:29+00:00",
    "short": true,
    "kind": "short",
-   "views": 6231,
+   "views": 6234,
    "excerpt": ""
   },
   {
@@ -854,7 +854,7 @@
    "published": "2026-07-10T22:30:33+00:00",
    "short": true,
    "kind": "short",
-   "views": 3285,
+   "views": 3287,
    "excerpt": ""
   },
   {
@@ -872,7 +872,7 @@
    "published": "2026-07-09T23:00:12+00:00",
    "short": true,
    "kind": "short",
-   "views": 1635,
+   "views": 1636,
    "excerpt": ""
   },
   {
@@ -881,7 +881,7 @@
    "published": "2026-07-09T23:00:00+00:00",
    "short": true,
    "kind": "short",
-   "views": 2789,
+   "views": 2790,
    "excerpt": ""
   },
   {
@@ -917,7 +917,7 @@
    "published": "2026-02-10T10:00:14+00:00",
    "short": true,
    "kind": "short",
-   "views": 746,
+   "views": 751,
    "excerpt": ""
   },
   {
@@ -926,7 +926,7 @@
    "published": "2026-02-09T15:47:47+00:00",
    "short": true,
    "kind": "short",
-   "views": 1875,
+   "views": 1878,
    "excerpt": ""
   },
   {
@@ -944,7 +944,7 @@
    "published": "2025-08-29T14:54:35+00:00",
    "short": true,
    "kind": "short",
-   "views": 2032,
+   "views": 2033,
    "excerpt": ""
   },
   {
